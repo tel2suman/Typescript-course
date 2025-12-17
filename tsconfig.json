@@ -2,9 +2,8 @@
   "compilerOptions": {
     //Defines how TS compiles code
     "target": "ES6",
-    "module": "ESNext",
-    "moduleResolution": "node",
-    "ignoreDeprecations": "6.0",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     "rootDir": "./src",
     "outDir": "./dist",
     "strict": true,
